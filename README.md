@@ -70,7 +70,7 @@ privacy model) is Pixtuoid's; see [Upstream documentation](#upstream-documentati
 
 Dungeons & Agents is published as a release of this repository: a Windows zip
 (`dungeons-and-agents-v<version>-x86_64-pc-windows-msvc.zip`) and its SHA-256.
-The [Pixtuoid para Orca](https://github.com/icaceresc/pixtuoid-orca-windows)
+The [Pixtuoid para Orca](https://github.com/icacerescai/pixtuoid-orca-windows)
 adapter downloads it in its `dungeon` mode, verifies the checksum and connects
 the agents Orca runs; follow that repository's README for the exact steps.
 

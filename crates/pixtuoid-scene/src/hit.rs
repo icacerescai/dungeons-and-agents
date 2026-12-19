@@ -16,7 +16,7 @@ use crate::pet::{PetKind, PetState};
 pub const REPO_URL: &str = env!("CARGO_PKG_REPOSITORY");
 
 /// Where the wall board's star links: this fork, which the board names.
-pub(crate) const STAR_URL: &str = "https://github.com/icaceresc/dungeons-and-agents";
+pub(crate) const STAR_URL: &str = "https://github.com/icacerescai/dungeons-and-agents";
 
 /// Where the coffee machine links.
 pub(crate) const COFFEE_URL: &str = "https://buymeacoffee.com/IvanWng97";
