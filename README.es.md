@@ -32,7 +32,7 @@ mientras trabaja.
 ## Instalación
 
 Se publica como *release* de este repositorio: un zip para Windows y su SHA-256.
-El adaptador [Pixtuoid para Orca](https://github.com/icaceresc/pixtuoid-orca-windows)
+El adaptador [Pixtuoid para Orca](https://github.com/icacerescai/pixtuoid-orca-windows)
 lo descarga en su modo `dungeon` y verifica la suma; sigue su README. Los
 ejecutables conservan los nombres `pixtuoid.exe` y `pixtuoid-hook.exe`, que el
 instalador y los hooks esperan.

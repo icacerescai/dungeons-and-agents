@@ -39,7 +39,7 @@ fn rendezvous(pack: &OfficeArt, agent: AgentId) -> Option<&str> {
 }
 
 /// What joins an Orca coworker's project and role in its title: the Orca
-/// adapter's `Agent.compose` (icaceresc/pixtuoid-orca-windows, `oficina.py`).
+/// adapter's `Agent.compose` (icacerescai/pixtuoid-orca-windows, `oficina.py`).
 const ROLE_SEPARATOR: &str = " \u{b7} ";
 
 /// A coworker's role in an Orca office. The Orca adapter reports each coworker
